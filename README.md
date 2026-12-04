@@ -1,5 +1,7 @@
 # QA Automation — Playwright E2E Suite
 
+![Playwright E2E](https://github.com/YuungBuda/qa-playwright-e2e/actions/workflows/playwright.yml/badge.svg)
+
 End-to-end test automation for a public demo e-commerce application
 ([Sauce Demo](https://www.saucedemo.com)), written in **JavaScript** with
 **Playwright**.
